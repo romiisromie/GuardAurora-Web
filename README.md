@@ -10,7 +10,7 @@ Initial Version
 
 Final Version
 
-Web App - https://romiisromie.github.io/GuardAurora-Web/
+Web App - https://guard-aurora.vercel.app/
 
 Pitch Video - https://youtu.be/FuFXBr3egaU?si=XVUKJtV-_8sPhMUF
 
