@@ -1,4 +1,12 @@
 # GuardAurora-Web
+
+> [!IMPORTANT]
+> **This is the first prototype of GuardAurora (April 2026), kept as project history.** It is no longer updated. Many features here are only mocked up: it does not send messages or call for help.
+>
+> **Current app:** [App Store](https://apps.apple.com/kz/app/guardaurora/id6828550040) · [Web version](https://guard-aurora.vercel.app/) · [Source code](https://github.com/romiisromie/GuardAurora)
+>
+> **Это первый прототип GuardAurora (апрель 2026), он сохранён как история проекта** и больше не обновляется. Многие функции здесь только показаны: он не отправляет сообщения и не вызывает помощь. Актуальная версия по ссылкам выше.
+
 This repository contains the project prototype and its user interfaces
 
 Initial Version

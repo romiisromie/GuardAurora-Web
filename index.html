@@ -165,9 +165,20 @@
 
   /* splash anim */
   @keyframes logoReveal { from{opacity:0;transform:scale(.8)} to{opacity:1;transform:scale(1)} }
+
+  /* ─── PROTOTYPE NOTICE ─── */
+  body { display: flex; flex-direction: column; }
+  #app { flex: 1; min-height: 0; height: auto; }
+  .phone-wrap { height: min(844px, 100%); }
+  .prototype-note { flex-shrink: 0; background: #FFE9A8; color: #2B2000; font-size: 13px; line-height: 1.4; text-align: center; padding: 10px 16px; }
+  .prototype-note a { color: #0B4F8A; font-weight: 700; }
 </style>
 </head>
 <body>
+<div class="prototype-note" role="note">
+  <strong>Это первый прототип (апрель 2026).</strong> Многие функции здесь только показаны и не работают: он не отправит SMS и не вызовет помощь. В опасности звоните 112.<br>
+  Настоящее приложение: <a href="https://apps.apple.com/kz/app/guardaurora/id6828550040">App Store</a> · <a href="https://guard-aurora.vercel.app/">веб-версия</a>
+</div>
 <div id="app">
 <div class="phone-wrap">
 
